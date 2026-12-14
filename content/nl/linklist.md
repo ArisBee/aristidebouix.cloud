@@ -12,6 +12,7 @@ Hier een lijst met links naar verschillende webbronnen over verschillende onderw
 * [Bishopfox](https://www.bishopfox.com/resources/tools/google-hacking-diggity/attack-tools): Een mooie verzameling van tools voor web crawling
 * [Bot or Not](http://truthy.indiana.edu/botornot/#): Bestudeer een Twitter gebruikersprofiel om de waarschijnlijkheid van een bot te bepalen
 * [Pipl](https://pipl.com): Zoek informatie over een persoon van een naam, e-mailadres, telefoonnummer ...
+* [UserSearch](https://usersearch.com/): Professioneel onderzoek naar gebruikersnamen, e-mailadressen en telefoonnummers met openbare en premiumgegevens in één platform. Voor sommige zoekopdrachten op gebruikersnaam is geen account nodig; volledige toegang vereist een goedgekeurd professioneel account (18+). Premiumgegevens zijn tegen betaling beschikbaar.
 * [Tweets Analyzer](https://github.com/x0rz/tweets_analyzer): Een opdrachtregel hulpprogramma voor tweet analyse (geolocatie, tijd, hashtags ...)
 * [Pakala](https://github.com/palkeo/pakala): Tool om kwetsbaarheden in Ethereum slimme contracten op te sporen
 * [2FA](https://twofactorauth.org/): Lijst ondersteund 2FA voor de belangrijkste internet websites
