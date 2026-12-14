@@ -13,6 +13,7 @@ Here a list of links to different web resources on various subjects.
 - [Bishopfox](https://www.bishopfox.com/resources/tools/google-hacking-diggity/attack-tools): A nice collection of tools for web crawling
 - [Bot or Not](http://truthy.indiana.edu/botornot/#): Study a Twitter user profile to identify the probability of being a bot
 - [Pipl](https://pipl.com): Find information on a person from a name, email, phone number ...
+- [UserSearch](https://usersearch.com/): Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 - [Tweets Analyzer](https://github.com/x0rz/tweets_analyzer): A command line tool for tweet analysis ( geolocation, time, hashtags ...)
 - [Pakala](https://github.com/palkeo/pakala): Tool to spot vulnerabilities inside of Ethereum smart contracts
 - [2FA](https://twofactorauth.org/): List supported 2FA for main Internet websites
